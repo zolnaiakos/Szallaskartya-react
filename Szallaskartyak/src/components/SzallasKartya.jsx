@@ -1,7 +1,9 @@
+import './SzallasKartya.css'
+
 export default function SzallasKartya({nev, ar, kedvezmeny, szabad, csillag, ertekeles}){
     return(
-        <div>
-            <p>{kedvezmeny}</p>
+        <div className='kartya'>
+            <span className='lastMinute'>{kedvezmeny>0?`Last minute - ${kedvezmeny}%`: '\u00A0'} </span>
             <h3>{nev} <span>{csillag}</span></h3>
             <p>{ertekeles}</p>
             <p>{ar}</p>
