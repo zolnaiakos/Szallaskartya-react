@@ -6,17 +6,85 @@
     padding: 10px;
 }
 
-.lastMinute{
-    position: absolute;
-    top: 6px;
-    left: 6px;
-    background-color: green;
-    border-radius: 5px;
-    color: white;
-    width: fit-content;
-    padding: 1px;
+.kartya h3{
+    font-size: 15px;
+    margin-top: 22px;
+    margin-bottom: 5px;
 }
 
-.kartya h3{
-    padding-top: 40px;
+.lastMinute{
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    background-color: green;
+    color: white;
+    border-radius: 4px;
+    padding: 3px 6px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.csillag {
+    color: orange;
+    margin-left: 4px;
+}
+
+.ertekeles {
+    display: inline-block;
+    color: white;
+    padding: 3px 5px;
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+.kivalo {
+    background-color: darkgreen;
+}
+
+.nagyonJo {
+    background-color: royalblue;
+}
+
+.jo {
+    background-color: gray;
+}
+
+.ar {
+    font-size: 12px;
+}
+
+.kedvezmenyesAr {
+    color: green;
+}
+
+.telthazSzoveg {
+    color: red;
+}
+
+.kevesSzoba {
+    color: darkorange;
+}
+
+.vanSzoba {
+    color: green;
+}
+
+.telthaz {
+    opacity: 0.5;
+}
+
+.kartya button {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    background-color: #204de0;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.kartya button:disabled {
+    background-color: #adb3bb;
+    cursor: not-allowed;
 }

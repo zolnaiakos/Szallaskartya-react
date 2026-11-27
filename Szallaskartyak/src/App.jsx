@@ -16,18 +16,23 @@ function App() {
   { id: 8, nev: "Rába Part Hotel", varos: "Győr", ar: 24900, kedvezmeny: 0, szabad: 4, csillag: 4, ertekeles: 8.5 },
   { id: 9, nev: "Ifjúsági Szálló", varos: "Győr", ar: 10900, kedvezmeny: 0, szabad: 12, csillag: 1, ertekeles: 6.8 },
 ]
+
 const VAROSOK = [...new Set(SZALLASOK.map(a => a.varos))].sort((b,c) => b.localeCompare(c, "hu"));
 console.log(VAROSOK);
 const SZALLASOK_SZAMA = SZALLASOK.length;
 const LASTMINUTE_SZALLASOK = SZALLASOK.filter(a=> a.kedvezmeny>0).length;
 const TELTHAZAK_SZAMA = SZALLASOK.filter(a=> a.szabad === 0).length;
 const ATLAGOS_ERTEKELES = SZALLASOK.reduce((osszeg, a)=>osszeg + a.ertekeles,0)/SZALLASOK.length
+const LEGOLCSOBB = SZALLASOK.reduce((legolcsobb, aktualis)=> {
+  return kedvezmenyes(aktualis) < kedvezmenyes(legolcsobb) ? aktualis : legolcsobb;
+})
 
 return (
     <>
     <main>
      <h1>Szálláskártyák</h1>
-      <div>
+
+      <div className='osszesito'>
         <p><strong>{SZALLASOK_SZAMA} szállás . {LASTMINUTE_SZALLASOK} last minute . {TELTHAZAK_SZAMA} telt ház</strong></p>
         <p>Átlagos értékelés: {ATLAGOS_ERTEKELES.toFixed(1)}</p>
       </div>
